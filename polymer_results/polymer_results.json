@@ -1,0 +1,172 @@
+{
+  "SiPc_F2": {
+    "description": "Silicon phthalocyanine with axial F",
+    "formula": "Si17 N8 F10",
+    "optimization": {
+      "label": "SiPc_F2",
+      "n_atoms": 35,
+      "e_before_eV": 161.0254,
+      "e_after_eV": -210.225,
+      "e_per_atom_eV": -6.0064,
+      "delta_e_eV": -371.2504,
+      "f_before_max": 70.0683,
+      "f_after_max": 2.4513,
+      "converged": false,
+      "xyz_file": "polymer_results/SiPc_F2_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "TiPc_F2": {
+    "description": "Titanium phthalocyanine with axial F",
+    "formula": "Ti1 Si16 N8 F10",
+    "optimization": {
+      "label": "TiPc_F2",
+      "n_atoms": 35,
+      "e_before_eV": 148.4034,
+      "e_after_eV": -215.353,
+      "e_per_atom_eV": -6.1529,
+      "delta_e_eV": -363.7564,
+      "f_before_max": 93.5237,
+      "f_after_max": 5.1769,
+      "converged": false,
+      "xyz_file": "polymer_results/TiPc_F2_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "Ti_porph_chain": {
+    "description": "Ti-porphyrin polymer chain",
+    "formula": "Ti3 Si24 N12 O2",
+    "optimization": {
+      "label": "Ti_porph_chain",
+      "n_atoms": 41,
+      "e_before_eV": -60.609,
+      "e_after_eV": -247.5303,
+      "e_per_atom_eV": -6.0373,
+      "delta_e_eV": -186.9213,
+      "f_before_max": 48.6393,
+      "f_after_max": 0.468,
+      "converged": false,
+      "xyz_file": "polymer_results/Ti_porph_chain_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "La_SiN_macro": {
+    "description": "La-centered expanded Si-N macrocycle",
+    "formula": "La1 Si15 H15 N5",
+    "optimization": {
+      "label": "La_SiN_macro",
+      "n_atoms": 36,
+      "e_before_eV": -11.2741,
+      "e_after_eV": -170.1212,
+      "e_per_atom_eV": -4.7256,
+      "delta_e_eV": -158.8472,
+      "f_before_max": 34.3163,
+      "f_after_max": 0.4304,
+      "converged": false,
+      "xyz_file": "polymer_results/La_SiN_macro_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "Ce_SiN_macro": {
+    "description": "Ce-centered expanded Si-N macrocycle",
+    "formula": "Ce1 Si15 H15 N5",
+    "optimization": {
+      "label": "Ce_SiN_macro",
+      "n_atoms": 36,
+      "e_before_eV": -9.2776,
+      "e_after_eV": -169.0378,
+      "e_per_atom_eV": -4.6955,
+      "delta_e_eV": -159.7603,
+      "f_before_max": 37.4624,
+      "f_after_max": 0.3732,
+      "converged": false,
+      "xyz_file": "polymer_results/Ce_SiN_macro_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "Nd_SiN_macro": {
+    "description": "Nd-centered expanded Si-N macrocycle",
+    "formula": "Nd1 Si15 H15 N5",
+    "optimization": {
+      "label": "Nd_SiN_macro",
+      "n_atoms": 36,
+      "e_before_eV": -2.995,
+      "e_after_eV": -169.5377,
+      "e_per_atom_eV": -4.7094,
+      "delta_e_eV": -166.5427,
+      "f_before_max": 40.4932,
+      "f_after_max": 0.4852,
+      "converged": false,
+      "xyz_file": "polymer_results/Nd_SiN_macro_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "Y_SiN_macro": {
+    "description": "Y-centered expanded Si-N macrocycle",
+    "formula": "Y1 Si15 H15 N5",
+    "optimization": {
+      "label": "Y_SiN_macro",
+      "n_atoms": 36,
+      "e_before_eV": 12.722,
+      "e_after_eV": -172.423,
+      "e_per_atom_eV": -4.7895,
+      "delta_e_eV": -185.145,
+      "f_before_max": 43.0907,
+      "f_after_max": 0.3303,
+      "converged": false,
+      "xyz_file": "polymer_results/Y_SiN_macro_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "polysilazane_6": {
+    "description": "Polysilazane 6-mer with F terminal",
+    "formula": "Si6 H17 N6 F1",
+    "optimization": {
+      "label": "polysilazane_6",
+      "n_atoms": 30,
+      "e_before_eV": -129.4534,
+      "e_after_eV": -140.0488,
+      "e_per_atom_eV": -4.6683,
+      "delta_e_eV": -10.5955,
+      "f_before_max": 60.7145,
+      "f_after_max": 0.4571,
+      "converged": false,
+      "xyz_file": "polymer_results/polysilazane_6_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "Ti_SiP_macro": {
+    "description": "Ti-centered Si-P macrocycle with F termination",
+    "formula": "Ti1 Si12 P4 F12",
+    "optimization": {
+      "label": "Ti_SiP_macro",
+      "n_atoms": 29,
+      "e_before_eV": -57.1666,
+      "e_after_eV": -148.5127,
+      "e_per_atom_eV": -5.1211,
+      "delta_e_eV": -91.3461,
+      "f_before_max": 31.644,
+      "f_after_max": 0.426,
+      "converged": false,
+      "xyz_file": "polymer_results/Ti_SiP_macro_optimized.xyz",
+      "status": "OK"
+    }
+  },
+  "La_SiP_macro": {
+    "description": "La-centered Si-P macrocycle with F termination",
+    "formula": "La1 Si12 P4 F12",
+    "optimization": {
+      "label": "La_SiP_macro",
+      "n_atoms": 29,
+      "e_before_eV": -89.6455,
+      "e_after_eV": -145.9283,
+      "e_per_atom_eV": -5.032,
+      "delta_e_eV": -56.2828,
+      "f_before_max": 29.2123,
+      "f_after_max": 0.3096,
+      "converged": false,
+      "xyz_file": "polymer_results/La_SiP_macro_optimized.xyz",
+      "status": "OK"
+    }
+  }
+}

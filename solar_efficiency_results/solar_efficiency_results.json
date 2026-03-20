@@ -1,0 +1,212 @@
+{
+  "Mg-C-N porphyrin (natural Chl)": {
+    "bandgap_eV": 1.85,
+    "type": "porphyrin",
+    "source": "Chlorophyll a Q-band: ~670 nm \u2192 1.85 eV",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 16.79,
+    "theoretical_Voc_V": 1.57,
+    "fill_factor": 0.917,
+    "estimated_real_pce_pct": 11.8
+  },
+  "Ti-C-N porphyrin": {
+    "bandgap_eV": 1.75,
+    "type": "porphyrin",
+    "source": "TiO-porphyrin analogs: 1.7-1.8 eV",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 18.03,
+    "theoretical_Voc_V": 1.47,
+    "fill_factor": 0.913,
+    "estimated_real_pce_pct": 12.5
+  },
+  "Mg-Si-N porphyrin": {
+    "bandgap_eV": 2.1,
+    "type": "si_porphyrin",
+    "source": "Estimated: Si widens gap vs C by ~0.25 eV; weaker conjugation",
+    "sq_limit_pct": 33.42,
+    "theoretical_Jsc_mA_cm2": 14.18,
+    "theoretical_Voc_V": 1.82,
+    "fill_factor": 0.926,
+    "estimated_real_pce_pct": 10.0
+  },
+  "Ti-Si-N porphyrin": {
+    "bandgap_eV": 1.65,
+    "type": "si_porphyrin",
+    "source": "Ti d-orbitals narrow gap; Si-N ring interaction",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 19.4,
+    "theoretical_Voc_V": 1.37,
+    "fill_factor": 0.908,
+    "estimated_real_pce_pct": 10.1
+  },
+  "Ti-Si-N-F porphyrin": {
+    "bandgap_eV": 1.7,
+    "type": "si_porphyrin",
+    "source": "F-groups slightly widen gap via inductive effect",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 18.7,
+    "theoretical_Voc_V": 1.42,
+    "fill_factor": 0.91,
+    "estimated_real_pce_pct": 10.1
+  },
+  "La-Si-N porphyrin": {
+    "bandgap_eV": 1.55,
+    "type": "si_porphyrin",
+    "source": "La f-orbital mixing; expanded ring reduces gap",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 20.92,
+    "theoretical_Voc_V": 1.27,
+    "fill_factor": 0.902,
+    "estimated_real_pce_pct": 10.1
+  },
+  "Ce-Si-N porphyrin": {
+    "bandgap_eV": 1.45,
+    "type": "si_porphyrin",
+    "source": "Ce 4f \u2192 \u03c0* transitions; strong red absorption predicted",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 22.59,
+    "theoretical_Voc_V": 1.17,
+    "fill_factor": 0.896,
+    "estimated_real_pce_pct": 10.1
+  },
+  "Nd-Si-N porphyrin": {
+    "bandgap_eV": 1.5,
+    "type": "si_porphyrin",
+    "source": "Nd f-orbital contributions; near-IR absorption",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 21.73,
+    "theoretical_Voc_V": 1.22,
+    "fill_factor": 0.899,
+    "estimated_real_pce_pct": 10.1
+  },
+  "Y-Si-N porphyrin": {
+    "bandgap_eV": 1.6,
+    "type": "si_porphyrin",
+    "source": "Y d-orbital mixing; moderate gap narrowing",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 20.14,
+    "theoretical_Voc_V": 1.32,
+    "fill_factor": 0.905,
+    "estimated_real_pce_pct": 10.1
+  },
+  "Ti-Si-P porphyrin": {
+    "bandgap_eV": 1.4,
+    "type": "si_porphyrin",
+    "source": "P 3p orbitals broaden valence band; smaller gap",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 23.49,
+    "theoretical_Voc_V": 1.12,
+    "fill_factor": 0.892,
+    "estimated_real_pce_pct": 10.1
+  },
+  "Ti-Si-P-F macrocycle": {
+    "bandgap_eV": 1.5,
+    "type": "si_porphyrin",
+    "source": "F widens gap vs bare Si-P",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 21.73,
+    "theoretical_Voc_V": 1.22,
+    "fill_factor": 0.899,
+    "estimated_real_pce_pct": 10.1
+  },
+  "TiPc-F\u2082 (Ti-phthalocyanine)": {
+    "bandgap_eV": 1.55,
+    "type": "polymer",
+    "source": "TiOPc known: 1.5-1.65 eV; F-axial analog similar",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 20.92,
+    "theoretical_Voc_V": 1.27,
+    "fill_factor": 0.902,
+    "estimated_real_pce_pct": 6.8
+  },
+  "SiPc-F\u2082 (Si-phthalocyanine)": {
+    "bandgap_eV": 1.75,
+    "type": "polymer",
+    "source": "SiPc known: 1.7-1.8 eV experimentally",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 18.03,
+    "theoretical_Voc_V": 1.47,
+    "fill_factor": 0.913,
+    "estimated_real_pce_pct": 5.5
+  },
+  "Ti-porphyrin chain (Si-O-Si)": {
+    "bandgap_eV": 1.5,
+    "type": "polymer",
+    "source": "Polymeric porphyrin: band formation narrows gap",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 21.73,
+    "theoretical_Voc_V": 1.22,
+    "fill_factor": 0.899,
+    "estimated_real_pce_pct": 8.4
+  },
+  "MAPbI\u2083 (methylammonium lead iodide)": {
+    "bandgap_eV": 1.55,
+    "type": "perovskite",
+    "source": "Standard perovskite, PCE record ~25.7%",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 20.92,
+    "theoretical_Voc_V": 1.27,
+    "fill_factor": 0.902,
+    "estimated_real_pce_pct": 25.7
+  },
+  "FAPbI\u2083 (formamidinium lead iodide)": {
+    "bandgap_eV": 1.48,
+    "type": "perovskite",
+    "source": "Optimal bandgap perovskite, PCE record ~26.1%",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 22.07,
+    "theoretical_Voc_V": 1.2,
+    "fill_factor": 0.898,
+    "estimated_real_pce_pct": 26.1
+  },
+  "CsPbI\u2083 (all-inorganic)": {
+    "bandgap_eV": 1.73,
+    "type": "perovskite",
+    "source": "Inorganic perovskite, PCE ~21.5%",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 18.3,
+    "theoretical_Voc_V": 1.45,
+    "fill_factor": 0.912,
+    "estimated_real_pce_pct": 21.5
+  },
+  "CsPbBr\u2083 (wide bandgap)": {
+    "bandgap_eV": 2.3,
+    "type": "perovskite",
+    "source": "Wide-gap perovskite for tandems, PCE ~11%",
+    "sq_limit_pct": 32.31,
+    "theoretical_Jsc_mA_cm2": 12.52,
+    "theoretical_Voc_V": 2.02,
+    "fill_factor": 0.932,
+    "estimated_real_pce_pct": 11.0
+  },
+  "Perovskite-Si tandem": {
+    "bandgap_eV": 1.68,
+    "type": "perovskite",
+    "source": "Perovskite top cell in tandem, combined PCE ~33.9%",
+    "sq_limit_pct": 33.7,
+    "theoretical_Jsc_mA_cm2": 18.98,
+    "theoretical_Voc_V": 1.4,
+    "fill_factor": 0.909,
+    "estimated_real_pce_pct": 33.9
+  },
+  "Sn-Pb perovskite (narrow)": {
+    "bandgap_eV": 1.22,
+    "type": "perovskite",
+    "source": "Low-gap Sn-Pb for tandems, PCE ~24%",
+    "sq_limit_pct": 29.28,
+    "theoretical_Jsc_mA_cm2": 27.14,
+    "theoretical_Voc_V": 0.94,
+    "fill_factor": 0.877,
+    "estimated_real_pce_pct": 24.0
+  },
+  "c-Si (crystalline silicon)": {
+    "bandgap_eV": 1.12,
+    "type": "reference",
+    "source": "Dominant PV technology, record PCE ~26.8%",
+    "sq_limit_pct": 25.75,
+    "theoretical_Jsc_mA_cm2": 29.47,
+    "theoretical_Voc_V": 0.84,
+    "fill_factor": 0.866,
+    "estimated_real_pce_pct": 26.8
+  }
+}

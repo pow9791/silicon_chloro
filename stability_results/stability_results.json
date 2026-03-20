@@ -1,0 +1,2148 @@
+{
+  "Ce_SiN_F_S": {
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "formula": "Ce1 Si20 S1 N4 F12",
+    "bond_energy": {
+      "total_bond_energy_kJ": 29792.0,
+      "per_atom_kJ": 784.0,
+      "bond_count": 93,
+      "bond_details": [
+        {
+          "pair": "Ce-N",
+          "dist": 2.52,
+          "bde": 527
+        },
+        {
+          "pair": "Ce-N",
+          "dist": 2.52,
+          "bde": 527
+        },
+        {
+          "pair": "Ce-N",
+          "dist": 2.52,
+          "bde": 527
+        },
+        {
+          "pair": "Ce-N",
+          "dist": 2.52,
+          "bde": 527
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.882,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.882,
+          "bde": 355
+        },
+        {
+          "pair": "N-S",
+          "dist": 2.016,
+          "bde": 200
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.872,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.088,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.804,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 3.072,
+          "bde": 226
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2422,
+      "max_strain": 0.6563,
+      "strain_by_type": {
+        "Ce-N": 0.0,
+        "N-Si": 0.5095,
+        "N-S": 0.008,
+        "Si-Si": 0.1999,
+        "S-Si": 0.3309,
+        "F-Si": 0.0,
+        "F-F": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -1.1465,
+      "chgnet_energy_per_atom_eV": -0.0302,
+      "max_force_eV_A": 35.1434,
+      "mean_force_eV_A": 12.997,
+      "status": "OK"
+    }
+  },
+  "Ce_SiN_H_O": {
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "Ce1 Si20 H12 N4 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 27196.0,
+      "per_atom_kJ": 715.7,
+      "bond_count": 93,
+      "bond_details": [
+        {
+          "pair": "Ce-N",
+          "dist": 2.52,
+          "bde": 527
+        },
+        {
+          "pair": "Ce-N",
+          "dist": 2.52,
+          "bde": 527
+        },
+        {
+          "pair": "Ce-N",
+          "dist": 2.52,
+          "bde": 527
+        },
+        {
+          "pair": "Ce-N",
+          "dist": 2.52,
+          "bde": 527
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.882,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.882,
+          "bde": 355
+        },
+        {
+          "pair": "N-O",
+          "dist": 2.016,
+          "bde": 200
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.872,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.088,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.804,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 3.072,
+          "bde": 226
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2346,
+      "max_strain": 0.6563,
+      "strain_by_type": {
+        "Ce-N": 0.0,
+        "N-Si": 0.5095,
+        "N-O": 0.008,
+        "Si-Si": 0.1999,
+        "O-Si": 0.154,
+        "H-Si": 0.0,
+        "H-H": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -1.9595,
+      "chgnet_energy_per_atom_eV": -0.0516,
+      "max_force_eV_A": 46.896,
+      "mean_force_eV_A": 14.6341,
+      "status": "OK"
+    }
+  },
+  "La_SiN_H_O": {
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "La1 Si20 H12 N4 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 27164.0,
+      "per_atom_kJ": 714.8,
+      "bond_count": 93,
+      "bond_details": [
+        {
+          "pair": "La-N",
+          "dist": 2.55,
+          "bde": 519
+        },
+        {
+          "pair": "La-N",
+          "dist": 2.55,
+          "bde": 519
+        },
+        {
+          "pair": "La-N",
+          "dist": 2.55,
+          "bde": 519
+        },
+        {
+          "pair": "La-N",
+          "dist": 2.55,
+          "bde": 519
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.901,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.901,
+          "bde": 355
+        },
+        {
+          "pair": "N-O",
+          "dist": 2.04,
+          "bde": 200
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.872,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.088,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.804,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 3.114,
+          "bde": 226
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2368,
+      "max_strain": 0.6672,
+      "strain_by_type": {
+        "La-N": 0.0,
+        "N-Si": 0.5131,
+        "N-O": 0.02,
+        "Si-Si": 0.2014,
+        "O-Si": 0.1632,
+        "H-Si": 0.0,
+        "H-H": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -1.9869,
+      "chgnet_energy_per_atom_eV": -0.0523,
+      "max_force_eV_A": 48.0974,
+      "mean_force_eV_A": 14.9449,
+      "status": "OK"
+    }
+  },
+  "La_SiP_H_S": {
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "formula": "La1 Si20 P4 H12 S1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 27392.0,
+      "per_atom_kJ": 720.8,
+      "bond_count": 103,
+      "bond_details": [
+        {
+          "pair": "La-P",
+          "dist": 1.8,
+          "bde": 350
+        },
+        {
+          "pair": "La-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "La-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "La-P",
+          "dist": 1.8,
+          "bde": 350
+        },
+        {
+          "pair": "La-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "La-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "La-P",
+          "dist": 1.8,
+          "bde": 350
+        },
+        {
+          "pair": "La-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "La-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "La-P",
+          "dist": 1.8,
+          "bde": 350
+        },
+        {
+          "pair": "La-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "La-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "P-Si",
+          "dist": 1.622,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 3.083,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 1.622,
+          "bde": 290
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2376,
+      "max_strain": 0.5093,
+      "strain_by_type": {
+        "La-P": 0.3571,
+        "La-Si": 0.5093,
+        "P-Si": 0.2856,
+        "P-P": 0.2728,
+        "P-S": 0.28,
+        "Si-Si": 0.1946,
+        "S-Si": 0.2429,
+        "H-Si": 0.0
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": 0.7847,
+      "chgnet_energy_per_atom_eV": 0.0207,
+      "max_force_eV_A": 56.2032,
+      "mean_force_eV_A": 13.967,
+      "status": "OK"
+    }
+  },
+  "Mg_CN_H_O": {
+    "substitution": {
+      "center": "Mg",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "Mg1 H12 C20 N4 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 53462.0,
+      "per_atom_kJ": 1406.9,
+      "bond_count": 161,
+      "bond_details": [
+        {
+          "pair": "Mg-N",
+          "dist": 1.8,
+          "bde": 220
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 2.488,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 2.488,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-N",
+          "dist": 1.8,
+          "bde": 220
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 2.488,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 2.488,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-N",
+          "dist": 1.8,
+          "bde": 220
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 2.488,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 2.488,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-N",
+          "dist": 1.8,
+          "bde": 220
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 2.488,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 2.488,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 3.011,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 3.011,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-C",
+          "dist": 3.011,
+          "bde": 200
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.49,
+      "max_strain": 1.1818,
+      "strain_by_type": {
+        "Mg-N": 0.1304,
+        "C-Mg": 0.3312,
+        "C-N": 0.5164,
+        "N-N": 0.2728,
+        "N-O": 0.28,
+        "C-C": 0.5002,
+        "C-H": 0.6131,
+        "C-O": 0.4116,
+        "H-H": 0.178,
+        "H-O": 0.618
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -3.1637,
+      "chgnet_energy_per_atom_eV": -0.0833,
+      "max_force_eV_A": 81.4425,
+      "mean_force_eV_A": 28.5765,
+      "status": "OK"
+    }
+  },
+  "Mg_SiN_H_O": {
+    "substitution": {
+      "center": "Mg",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "Mg1 Si20 H12 N4 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 32112.0,
+      "per_atom_kJ": 845.1,
+      "bond_count": 115,
+      "bond_details": [
+        {
+          "pair": "Mg-N",
+          "dist": 1.8,
+          "bde": 220
+        },
+        {
+          "pair": "Mg-Si",
+          "dist": 2.706,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-Si",
+          "dist": 2.706,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-N",
+          "dist": 1.8,
+          "bde": 220
+        },
+        {
+          "pair": "Mg-Si",
+          "dist": 2.706,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-Si",
+          "dist": 2.706,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-N",
+          "dist": 1.8,
+          "bde": 220
+        },
+        {
+          "pair": "Mg-Si",
+          "dist": 2.706,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-Si",
+          "dist": 2.706,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-N",
+          "dist": 1.8,
+          "bde": 220
+        },
+        {
+          "pair": "Mg-Si",
+          "dist": 2.706,
+          "bde": 200
+        },
+        {
+          "pair": "Mg-Si",
+          "dist": 2.706,
+          "bde": 200
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2514,
+      "max_strain": 0.5932,
+      "strain_by_type": {
+        "Mg-N": 0.1304,
+        "Mg-Si": 0.3528,
+        "N-Si": 0.4443,
+        "N-N": 0.2728,
+        "N-O": 0.28,
+        "Si-Si": 0.1852,
+        "O-Si": 0.2741,
+        "H-Si": 0.0,
+        "H-H": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": 0.7982,
+      "chgnet_energy_per_atom_eV": 0.021,
+      "max_force_eV_A": 60.7061,
+      "mean_force_eV_A": 16.2539,
+      "status": "OK"
+    }
+  },
+  "Nd_SiN_H_O": {
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "Nd1 Si20 H12 N4 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 26972.0,
+      "per_atom_kJ": 709.8,
+      "bond_count": 93,
+      "bond_details": [
+        {
+          "pair": "Nd-N",
+          "dist": 2.48,
+          "bde": 471
+        },
+        {
+          "pair": "Nd-N",
+          "dist": 2.48,
+          "bde": 471
+        },
+        {
+          "pair": "Nd-N",
+          "dist": 2.48,
+          "bde": 471
+        },
+        {
+          "pair": "Nd-N",
+          "dist": 2.48,
+          "bde": 471
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.857,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.857,
+          "bde": 355
+        },
+        {
+          "pair": "N-O",
+          "dist": 1.984,
+          "bde": 200
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.872,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.088,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.804,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 3.015,
+          "bde": 226
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2319,
+      "max_strain": 0.6419,
+      "strain_by_type": {
+        "N-Nd": 0.0,
+        "N-Si": 0.5047,
+        "N-O": 0.008,
+        "Si-Si": 0.1978,
+        "O-Si": 0.1416,
+        "H-Si": 0.0,
+        "H-H": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -1.8897,
+      "chgnet_energy_per_atom_eV": -0.0497,
+      "max_force_eV_A": 43.3147,
+      "mean_force_eV_A": 14.0778,
+      "status": "OK"
+    }
+  },
+  "Nd_SiP_F_Se": {
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "Se"
+    },
+    "formula": "Nd1 Si20 P4 Se1 F12",
+    "bond_energy": {
+      "total_bond_energy_kJ": 29306.0,
+      "per_atom_kJ": 771.2,
+      "bond_count": 103,
+      "bond_details": [
+        {
+          "pair": "Nd-P",
+          "dist": 1.8,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-P",
+          "dist": 1.8,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-P",
+          "dist": 1.8,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-P",
+          "dist": 1.8,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "Nd-Si",
+          "dist": 3.019,
+          "bde": 200
+        },
+        {
+          "pair": "P-Si",
+          "dist": 1.622,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 3.083,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 1.622,
+          "bde": 290
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.228,
+      "max_strain": 0.5093,
+      "strain_by_type": {
+        "Nd-P": 0.1,
+        "Nd-Si": 0.5093,
+        "P-Si": 0.2856,
+        "P-P": 0.2728,
+        "P-Se": 0.28,
+        "Si-Si": 0.1946,
+        "Se-Si": 0.2499,
+        "F-Si": 0.0
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": 0.6745,
+      "chgnet_energy_per_atom_eV": 0.0177,
+      "max_force_eV_A": 65.7656,
+      "mean_force_eV_A": 15.9557,
+      "status": "OK"
+    }
+  },
+  "Ti_CN_H_O": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "Ti1 H12 C20 N4 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 44342.0,
+      "per_atom_kJ": 1166.9,
+      "bond_count": 133,
+      "bond_details": [
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-C",
+          "dist": 2.773,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-C",
+          "dist": 2.773,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-C",
+          "dist": 2.773,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-C",
+          "dist": 2.773,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-C",
+          "dist": 2.773,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-C",
+          "dist": 2.773,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-C",
+          "dist": 2.773,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-C",
+          "dist": 2.773,
+          "bde": 200
+        },
+        {
+          "pair": "N-C",
+          "dist": 0.988,
+          "bde": 305
+        },
+        {
+          "pair": "N-C",
+          "dist": 1.86,
+          "bde": 305
+        },
+        {
+          "pair": "N-C",
+          "dist": 0.988,
+          "bde": 305
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.4544,
+      "max_strain": 1.2635,
+      "strain_by_type": {
+        "N-Ti": 0.0,
+        "C-Ti": 0.3863,
+        "C-N": 0.623,
+        "N-N": 0.4849,
+        "N-O": 0.16,
+        "C-C": 0.4724,
+        "C-O": 0.4554,
+        "C-H": 0.3239,
+        "H-H": 0.178,
+        "H-O": 0.4121
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -3.6295,
+      "chgnet_energy_per_atom_eV": -0.0955,
+      "max_force_eV_A": 69.2766,
+      "mean_force_eV_A": 26.9837,
+      "status": "OK"
+    }
+  },
+  "Ti_SiAs_H_Se": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "formula": "Ti1 Si20 As4 H12 Se1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 18172.0,
+      "per_atom_kJ": 478.2,
+      "bond_count": 73,
+      "bond_details": [
+        {
+          "pair": "Ti-As",
+          "dist": 2.6,
+          "bde": 260
+        },
+        {
+          "pair": "Ti-As",
+          "dist": 2.6,
+          "bde": 260
+        },
+        {
+          "pair": "Ti-As",
+          "dist": 2.6,
+          "bde": 260
+        },
+        {
+          "pair": "Ti-As",
+          "dist": 2.6,
+          "bde": 260
+        },
+        {
+          "pair": "As-Si",
+          "dist": 1.716,
+          "bde": 240
+        },
+        {
+          "pair": "As-Si",
+          "dist": 3.165,
+          "bde": 240
+        },
+        {
+          "pair": "As-Si",
+          "dist": 1.716,
+          "bde": 240
+        },
+        {
+          "pair": "As-Si",
+          "dist": 3.165,
+          "bde": 240
+        },
+        {
+          "pair": "As-Se",
+          "dist": 2.08,
+          "bde": 200
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.872,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.856,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 3.004,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.928,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Se",
+          "dist": 1.82,
+          "bde": 285
+        },
+        {
+          "pair": "Si-H",
+          "dist": 1.48,
+          "bde": 318
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.1853,
+      "max_strain": 0.3296,
+      "strain_by_type": {
+        "As-Ti": 0.0,
+        "As-Si": 0.3043,
+        "As-Se": 0.04,
+        "Si-Si": 0.2104,
+        "Se-Si": 0.2608,
+        "H-Si": 0.0
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -2.0889,
+      "chgnet_energy_per_atom_eV": -0.055,
+      "max_force_eV_A": 28.7379,
+      "mean_force_eV_A": 8.0531,
+      "status": "OK"
+    }
+  },
+  "Ti_SiN_Cl_O": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "Cl",
+      "keto_atom": "O"
+    },
+    "formula": "Ti1 Si20 N4 Cl12 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 34312.0,
+      "per_atom_kJ": 902.9,
+      "bond_count": 115,
+      "bond_details": [
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.286,
+      "max_strain": 0.7455,
+      "strain_by_type": {
+        "N-Ti": 0.0,
+        "Si-Ti": 0.4923,
+        "N-Si": 0.5244,
+        "N-N": 0.4849,
+        "N-O": 0.16,
+        "Si-Si": 0.1783,
+        "O-Si": 0.3415,
+        "Cl-Si": 0.0,
+        "Cl-Cl": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -0.4398,
+      "chgnet_energy_per_atom_eV": -0.0116,
+      "max_force_eV_A": 38.1748,
+      "mean_force_eV_A": 13.4986,
+      "status": "OK"
+    }
+  },
+  "Ti_SiN_F_O": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "O"
+    },
+    "formula": "Ti1 Si20 N4 O1 F12",
+    "bond_energy": {
+      "total_bond_energy_kJ": 36100.0,
+      "per_atom_kJ": 950.0,
+      "bond_count": 115,
+      "bond_details": [
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.286,
+      "max_strain": 0.7455,
+      "strain_by_type": {
+        "N-Ti": 0.0,
+        "Si-Ti": 0.4923,
+        "N-Si": 0.5244,
+        "N-N": 0.4849,
+        "N-O": 0.16,
+        "Si-Si": 0.1783,
+        "O-Si": 0.3415,
+        "F-Si": 0.0,
+        "F-F": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -1.1878,
+      "chgnet_energy_per_atom_eV": -0.0313,
+      "max_force_eV_A": 37.812,
+      "mean_force_eV_A": 13.1897,
+      "status": "OK"
+    }
+  },
+  "Ti_SiN_H_O": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "Ti1 Si20 H12 N4 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 33136.0,
+      "per_atom_kJ": 872.0,
+      "bond_count": 115,
+      "bond_details": [
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.286,
+      "max_strain": 0.7455,
+      "strain_by_type": {
+        "N-Ti": 0.0,
+        "Si-Ti": 0.4923,
+        "N-Si": 0.5244,
+        "N-N": 0.4849,
+        "N-O": 0.16,
+        "Si-Si": 0.1783,
+        "O-Si": 0.3415,
+        "H-Si": 0.0,
+        "H-H": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -0.7938,
+      "chgnet_energy_per_atom_eV": -0.0209,
+      "max_force_eV_A": 35.7185,
+      "mean_force_eV_A": 11.5248,
+      "status": "OK"
+    }
+  },
+  "Ti_SiN_H_S": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "formula": "Ti1 Si20 H12 S1 N4",
+    "bond_energy": {
+      "total_bond_energy_kJ": 32584.0,
+      "per_atom_kJ": 857.5,
+      "bond_count": 115,
+      "bond_details": [
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2859,
+      "max_strain": 0.7177,
+      "strain_by_type": {
+        "N-Ti": 0.0,
+        "Si-Ti": 0.4923,
+        "N-Si": 0.5244,
+        "N-N": 0.4849,
+        "N-S": 0.16,
+        "Si-Si": 0.1783,
+        "S-Si": 0.3396,
+        "H-Si": 0.0,
+        "H-H": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -0.2224,
+      "chgnet_energy_per_atom_eV": -0.0059,
+      "max_force_eV_A": 31.5622,
+      "mean_force_eV_A": 11.4569,
+      "status": "OK"
+    }
+  },
+  "Ti_SiN_H_Se": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "formula": "Ti1 Si20 H12 Se1 N4",
+    "bond_energy": {
+      "total_bond_energy_kJ": 32134.0,
+      "per_atom_kJ": 845.6,
+      "bond_count": 115,
+      "bond_details": [
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-N",
+          "dist": 2.1,
+          "bde": 476
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "Ti-Si",
+          "dist": 2.985,
+          "bde": 200
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2859,
+      "max_strain": 0.7177,
+      "strain_by_type": {
+        "N-Ti": 0.0,
+        "Si-Ti": 0.4923,
+        "N-Si": 0.5244,
+        "N-N": 0.4849,
+        "N-Se": 0.16,
+        "Si-Si": 0.1783,
+        "Se-Si": 0.3391,
+        "H-Si": 0.0,
+        "H-H": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": 0.103,
+      "chgnet_energy_per_atom_eV": 0.0027,
+      "max_force_eV_A": 31.4083,
+      "mean_force_eV_A": 11.79,
+      "status": "OK"
+    }
+  },
+  "Ti_SiP_F_S": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "formula": "Ti1 Si20 P4 S1 F12",
+    "bond_energy": {
+      "total_bond_energy_kJ": 22356.0,
+      "per_atom_kJ": 588.3,
+      "bond_count": 73,
+      "bond_details": [
+        {
+          "pair": "Ti-P",
+          "dist": 2.5,
+          "bde": 290
+        },
+        {
+          "pair": "Ti-P",
+          "dist": 2.5,
+          "bde": 290
+        },
+        {
+          "pair": "Ti-P",
+          "dist": 2.5,
+          "bde": 290
+        },
+        {
+          "pair": "Ti-P",
+          "dist": 2.5,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 1.622,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 3.083,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 1.622,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 3.083,
+          "bde": 290
+        },
+        {
+          "pair": "P-S",
+          "dist": 2.0,
+          "bde": 200
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.872,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.7,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.899,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.853,
+          "bde": 226
+        },
+        {
+          "pair": "Si-S",
+          "dist": 1.741,
+          "bde": 360
+        },
+        {
+          "pair": "Si-F",
+          "dist": 1.6,
+          "bde": 565
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.179,
+      "max_strain": 0.3703,
+      "strain_by_type": {
+        "P-Ti": 0.0,
+        "P-Si": 0.3246,
+        "P-S": 0.0,
+        "Si-Si": 0.1931,
+        "S-Si": 0.2298,
+        "F-Si": 0.0
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -2.4185,
+      "chgnet_energy_per_atom_eV": -0.0636,
+      "max_force_eV_A": 29.4691,
+      "mean_force_eV_A": 9.7514,
+      "status": "OK"
+    }
+  },
+  "Ti_SiP_H_O": {
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "Ti1 Si20 P4 H12 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 19760.0,
+      "per_atom_kJ": 520.0,
+      "bond_count": 73,
+      "bond_details": [
+        {
+          "pair": "Ti-P",
+          "dist": 2.5,
+          "bde": 290
+        },
+        {
+          "pair": "Ti-P",
+          "dist": 2.5,
+          "bde": 290
+        },
+        {
+          "pair": "Ti-P",
+          "dist": 2.5,
+          "bde": 290
+        },
+        {
+          "pair": "Ti-P",
+          "dist": 2.5,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 1.622,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 3.083,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 1.622,
+          "bde": 290
+        },
+        {
+          "pair": "P-Si",
+          "dist": 3.083,
+          "bde": 290
+        },
+        {
+          "pair": "P-O",
+          "dist": 2.0,
+          "bde": 200
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.872,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.7,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.899,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.853,
+          "bde": 226
+        },
+        {
+          "pair": "Si-O",
+          "dist": 1.741,
+          "bde": 452
+        },
+        {
+          "pair": "Si-H",
+          "dist": 1.48,
+          "bde": 318
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.1695,
+      "max_strain": 0.3703,
+      "strain_by_type": {
+        "P-Ti": 0.0,
+        "P-Si": 0.3246,
+        "O-P": 0.0,
+        "Si-Si": 0.1931,
+        "O-Si": 0.0571,
+        "H-Si": 0.0
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -2.3681,
+      "chgnet_energy_per_atom_eV": -0.0623,
+      "max_force_eV_A": 35.9338,
+      "mean_force_eV_A": 9.9768,
+      "status": "OK"
+    }
+  },
+  "Y_SiAs_Cl_S": {
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "Cl",
+      "keto_atom": "S"
+    },
+    "formula": "Y1 Si20 As4 S1 Cl12",
+    "bond_energy": {
+      "total_bond_energy_kJ": 26368.0,
+      "per_atom_kJ": 693.9,
+      "bond_count": 103,
+      "bond_details": [
+        {
+          "pair": "Y-As",
+          "dist": 1.8,
+          "bde": 200
+        },
+        {
+          "pair": "Y-Si",
+          "dist": 3.1,
+          "bde": 200
+        },
+        {
+          "pair": "Y-Si",
+          "dist": 3.1,
+          "bde": 200
+        },
+        {
+          "pair": "Y-As",
+          "dist": 1.8,
+          "bde": 200
+        },
+        {
+          "pair": "Y-Si",
+          "dist": 3.1,
+          "bde": 200
+        },
+        {
+          "pair": "Y-Si",
+          "dist": 3.1,
+          "bde": 200
+        },
+        {
+          "pair": "Y-As",
+          "dist": 1.8,
+          "bde": 200
+        },
+        {
+          "pair": "Y-Si",
+          "dist": 3.1,
+          "bde": 200
+        },
+        {
+          "pair": "Y-Si",
+          "dist": 3.1,
+          "bde": 200
+        },
+        {
+          "pair": "Y-As",
+          "dist": 1.8,
+          "bde": 200
+        },
+        {
+          "pair": "Y-Si",
+          "dist": 3.1,
+          "bde": 200
+        },
+        {
+          "pair": "Y-Si",
+          "dist": 3.1,
+          "bde": 200
+        },
+        {
+          "pair": "As-Si",
+          "dist": 1.716,
+          "bde": 240
+        },
+        {
+          "pair": "As-Si",
+          "dist": 3.165,
+          "bde": 240
+        },
+        {
+          "pair": "As-Si",
+          "dist": 1.716,
+          "bde": 240
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2275,
+      "max_strain": 0.5502,
+      "strain_by_type": {
+        "As-Y": 0.1,
+        "Si-Y": 0.5502,
+        "As-Si": 0.2572,
+        "As-As": 0.2728,
+        "As-S": 0.28,
+        "Si-Si": 0.2123,
+        "S-Si": 0.231,
+        "Cl-Si": 0.0
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": 0.7104,
+      "chgnet_energy_per_atom_eV": 0.0187,
+      "max_force_eV_A": 60.6878,
+      "mean_force_eV_A": 16.2095,
+      "status": "OK"
+    }
+  },
+  "Y_SiN_H_O": {
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "formula": "Y1 Si20 H12 N4 O1",
+    "bond_energy": {
+      "total_bond_energy_kJ": 27900.0,
+      "per_atom_kJ": 734.2,
+      "bond_count": 95,
+      "bond_details": [
+        {
+          "pair": "Y-N",
+          "dist": 2.35,
+          "bde": 477
+        },
+        {
+          "pair": "Y-N",
+          "dist": 2.35,
+          "bde": 477
+        },
+        {
+          "pair": "Y-N",
+          "dist": 2.35,
+          "bde": 477
+        },
+        {
+          "pair": "Y-N",
+          "dist": 2.35,
+          "bde": 477
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 1.255,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.772,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.776,
+          "bde": 355
+        },
+        {
+          "pair": "N-Si",
+          "dist": 2.776,
+          "bde": 355
+        },
+        {
+          "pair": "N-O",
+          "dist": 1.88,
+          "bde": 200
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 1.872,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.088,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.804,
+          "bde": 226
+        },
+        {
+          "pair": "Si-Si",
+          "dist": 2.831,
+          "bde": 226
+        }
+      ]
+    },
+    "geometric_strain": {
+      "mean_strain": 0.2394,
+      "max_strain": 0.9153,
+      "strain_by_type": {
+        "N-Y": 0.0,
+        "N-Si": 0.4892,
+        "N-O": 0.06,
+        "Si-Si": 0.1911,
+        "O-Si": 0.3933,
+        "H-Si": 0.0,
+        "H-H": 0.044
+      }
+    },
+    "chgnet": {
+      "chgnet_energy_eV": -1.6692,
+      "chgnet_energy_per_atom_eV": -0.0439,
+      "max_force_eV_A": 36.086,
+      "mean_force_eV_A": 12.7245,
+      "status": "OK"
+    }
+  }
+}

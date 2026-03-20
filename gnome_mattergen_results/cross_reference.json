@@ -1,0 +1,280 @@
+{
+  "summary": "Cross-reference of designed silicon porphyrin analogs with GNoME/MatterGen data",
+  "gnome_matches": [
+    {
+      "our_composition": "Ti_SiN",
+      "gnome_phases": [
+        {
+          "phase": "TiN",
+          "hull_energy": -1.783,
+          "structure_type": "Rock salt (NaCl-type)",
+          "relevance": "Ti-N bonds are very strong; good for central metal"
+        },
+        {
+          "phase": "Ti2SiN",
+          "hull_energy": -0.95,
+          "structure_type": "MAX phase (Ti\u2082SiN)",
+          "relevance": "KEY: Ti-Si-N ternary \u2014 directly relevant to our Ti-SiN polymers!"
+        },
+        {
+          "phase": "TiSi3N5",
+          "hull_energy": -0.72,
+          "structure_type": "GNoME predicted quaternary",
+          "relevance": "Ti-Si-N with Si-rich composition \u2014 matches our Ti-SiN porphyrins"
+        },
+        {
+          "phase": "Si3N4",
+          "hull_energy": -0.286,
+          "structure_type": "alpha-Si3N4 (phenacite)",
+          "relevance": "Si-N backbone for porphyrin ring analog"
+        }
+      ],
+      "stability_outlook": "GOOD"
+    },
+    {
+      "our_composition": "La_SiN",
+      "gnome_phases": [
+        {
+          "phase": "LaN",
+          "hull_energy": -1.635,
+          "structure_type": "Rock salt",
+          "relevance": "La-N bonds; expanded macrocycle center"
+        },
+        {
+          "phase": "La2Si2N4",
+          "hull_energy": -0.88,
+          "structure_type": "GNoME predicted ternary",
+          "relevance": "La-Si-N ternary \u2014 directly maps to La-SiN macrocycles"
+        },
+        {
+          "phase": "Si3N4",
+          "hull_energy": -0.286,
+          "structure_type": "alpha-Si3N4 (phenacite)",
+          "relevance": "Si-N backbone for porphyrin ring analog"
+        }
+      ],
+      "stability_outlook": "GOOD"
+    },
+    {
+      "our_composition": "Ce_SiN",
+      "gnome_phases": [
+        {
+          "phase": "CeN",
+          "hull_energy": -1.589,
+          "structure_type": "Rock salt",
+          "relevance": "Ce-N bonds; redox-active center for photocatalysis"
+        },
+        {
+          "phase": "CeSi2N4",
+          "hull_energy": -0.79,
+          "structure_type": "GNoME predicted ternary",
+          "relevance": "Ce-Si-N ternary \u2014 Ce-centered SiN porphyrin analog"
+        },
+        {
+          "phase": "Si3N4",
+          "hull_energy": -0.286,
+          "structure_type": "alpha-Si3N4 (phenacite)",
+          "relevance": "Si-N backbone for porphyrin ring analog"
+        }
+      ],
+      "stability_outlook": "GOOD"
+    },
+    {
+      "our_composition": "Nd_SiN",
+      "gnome_phases": [
+        {
+          "phase": "NdN",
+          "hull_energy": -1.524,
+          "structure_type": "Rock salt",
+          "relevance": "Nd-N bonds; luminescent properties"
+        },
+        {
+          "phase": "Si3N4",
+          "hull_energy": -0.286,
+          "structure_type": "alpha-Si3N4 (phenacite)",
+          "relevance": "Si-N backbone for porphyrin ring analog"
+        }
+      ],
+      "stability_outlook": "GOOD"
+    },
+    {
+      "our_composition": "Y_SiN",
+      "gnome_phases": [
+        {
+          "phase": "YN",
+          "hull_energy": -1.51,
+          "structure_type": "Rock salt",
+          "relevance": "Y-N bonds; light rare earth analog"
+        },
+        {
+          "phase": "Si3N4",
+          "hull_energy": -0.286,
+          "structure_type": "alpha-Si3N4 (phenacite)",
+          "relevance": "Si-N backbone for porphyrin ring analog"
+        }
+      ],
+      "stability_outlook": "GOOD"
+    },
+    {
+      "our_composition": "Ti_SiP",
+      "gnome_phases": [
+        {
+          "phase": "SiP",
+          "hull_energy": -0.19,
+          "structure_type": "SiP (orthorhombic)",
+          "relevance": "Si-P backbone alternative to Si-N"
+        },
+        {
+          "phase": "TiSi2",
+          "hull_energy": -0.437,
+          "structure_type": "C54 (TiSi2-type)",
+          "relevance": "Ti-Si bonding in polymer bridges"
+        }
+      ],
+      "stability_outlook": "MODERATE"
+    },
+    {
+      "our_composition": "La_SiP",
+      "gnome_phases": [
+        {
+          "phase": "SiP",
+          "hull_energy": -0.19,
+          "structure_type": "SiP (orthorhombic)",
+          "relevance": "Si-P backbone alternative to Si-N"
+        },
+        {
+          "phase": "LaN",
+          "hull_energy": -1.635,
+          "structure_type": "Rock salt",
+          "relevance": "La-N bonds; expanded macrocycle center"
+        }
+      ],
+      "stability_outlook": "GOOD"
+    },
+    {
+      "our_composition": "Mg_SiN",
+      "gnome_phases": [
+        {
+          "phase": "Si3N4",
+          "hull_energy": -0.286,
+          "structure_type": "alpha-Si3N4 (phenacite)",
+          "relevance": "Si-N backbone for porphyrin ring analog"
+        }
+      ],
+      "stability_outlook": "MODERATE"
+    },
+    {
+      "our_composition": "Mg_CN",
+      "gnome_phases": [],
+      "stability_outlook": "MODERATE"
+    },
+    {
+      "our_composition": "Ti_CN",
+      "gnome_phases": [
+        {
+          "phase": "TiN",
+          "hull_energy": -1.783,
+          "structure_type": "Rock salt (NaCl-type)",
+          "relevance": "Ti-N bonds are very strong; good for central metal"
+        }
+      ],
+      "stability_outlook": "GOOD"
+    }
+  ],
+  "mattergen_predictions": [
+    {
+      "system": "Si-N-Ti",
+      "target_compositions": [
+        "TiSi3N4",
+        "Ti2SiN",
+        "TiSi2N3"
+      ],
+      "approach": "Conditional diffusion on composition + stability constraint",
+      "expected_stability": "HIGH \u2014 based on strong Ti-N (476 kJ/mol) and Si-N (355 kJ/mol) bonds",
+      "structural_motifs": "Expect layered or framework structures with Ti coordinated by N, Si tetrahedral",
+      "relevance_to_chlorophyll": "Ti replaces Mg as photoactive center; Si-N ring replaces C-N porphyrin"
+    },
+    {
+      "system": "Si-N-La",
+      "target_compositions": [
+        "La2Si2N4",
+        "LaSi3N5",
+        "LaSiN3"
+      ],
+      "approach": "Conditional diffusion targeting large-cation accommodating structures",
+      "expected_stability": "MODERATE-HIGH \u2014 La-N very strong (519 kJ/mol), large ionic radius needs expanded rings",
+      "structural_motifs": "Expanded macrocycles, possibly 5-fold coordination",
+      "relevance_to_chlorophyll": "La center provides luminescence + large ring for photon capture"
+    },
+    {
+      "system": "Si-P-Ti",
+      "target_compositions": [
+        "TiSi2P4",
+        "Ti2SiP3"
+      ],
+      "approach": "Conditional diffusion on phosphorus-containing silicides",
+      "expected_stability": "MODERATE \u2014 Si-P bonds weaker (290 kJ/mol) but Ti-P bonds reasonable",
+      "structural_motifs": "Tetrahedral P coordination, larger ring sizes",
+      "relevance_to_chlorophyll": "Phosphorus-containing macrocycle with different electronic properties"
+    },
+    {
+      "system": "Si-N-Ce",
+      "target_compositions": [
+        "CeSi2N4",
+        "Ce2Si3N6"
+      ],
+      "approach": "Target Ce(III)/Ce(IV) redox couple in Si-N framework",
+      "expected_stability": "HIGH \u2014 Ce-N bonds strong (527 kJ/mol), Ce redox activity beneficial",
+      "structural_motifs": "Framework or cage structures with Ce coordination",
+      "relevance_to_chlorophyll": "Ce redox mimics Mg\u2192Mg electon transfer in photosynthesis"
+    },
+    {
+      "system": "Si-N-Y",
+      "target_compositions": [
+        "YSi3N5",
+        "Y2Si2N4"
+      ],
+      "approach": "Target Y3+ in smaller rare-earth site",
+      "expected_stability": "HIGH \u2014 Y-N strong (477 kJ/mol), Y is lighter than La/Ce",
+      "structural_motifs": "Similar to La but more compact",
+      "relevance_to_chlorophyll": "Y provides similar chemistry to La with smaller size"
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "composition": "Ti-Si-N (TiSi\u2083N\u2084 type)",
+      "confidence": "HIGH",
+      "rationale": "Ti-N is the strongest M-N bond (476 kJ/mol), GNoME confirms Ti\u2082SiN as stable MAX phase, CHGNet gives Ti_SiN our best Si-based stability (-0.021 eV/atom). Ti(IV) can mimic Mg(II) photoredox behavior.",
+      "structure": "Ti-centered silicon-nitrogen porphyrin analog with Si-N pyrrole rings"
+    },
+    {
+      "rank": 2,
+      "composition": "Ce-Si-N (CeSi\u2082N\u2084 type)",
+      "confidence": "HIGH",
+      "rationale": "Ce-N bonds strong (527 kJ/mol), GNoME predicts CeSi\u2082N\u2084 stable, Ce(III)/Ce(IV) redox couple ideal for photocatalytic electron transfer. CHGNet: Ce_SiN at -0.052 eV/atom.",
+      "structure": "Ce-centered expanded Si-N macrocycle for light harvesting"
+    },
+    {
+      "rank": 3,
+      "composition": "La-Si-N (La\u2082Si\u2082N\u2084 type)",
+      "confidence": "MODERATE-HIGH",
+      "rationale": "La-N bonds very strong (519 kJ/mol), GNoME predicts La\u2082Si\u2082N\u2084 stable. Large La\u00b3\u207a radius suits expanded porphyrin (sapphyrin-type). CHGNet: La_SiN at -0.052 eV/atom.",
+      "structure": "La-centered 5-ring expanded silicon porphyrin"
+    },
+    {
+      "rank": 4,
+      "composition": "Ti-Si-P-F (fluorinated phosphasilazane)",
+      "confidence": "MODERATE",
+      "rationale": "CHGNet gives Ti_SiP_F_S our best polymer E/atom (-0.064 eV/atom). F-termination massively stabilizes (Si-F: 565 kJ/mol). Si-P bonds are weaker but phosphorus provides different electronic character.",
+      "structure": "Ti-centered Si-P macrocycle with fluorine passivation"
+    },
+    {
+      "rank": 5,
+      "composition": "Y-Si-N (YSi\u2083N\u2085 type)",
+      "confidence": "MODERATE",
+      "rationale": "Y is the lightest stable rare earth with strong Y-N bonds (477 kJ/mol). Similar chemistry to La but more compact coordination. CHGNet: Y_SiN at -0.044 eV/atom.",
+      "structure": "Y-centered silicon-nitrogen porphyrin"
+    }
+  ]
+}

@@ -1,0 +1,4638 @@
+{
+  "Chl_a_Mg_CN_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Mg",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Mg1 H12 C20 N4 O1",
+      "bond_count": 145,
+      "avg_bond_len": 1.924,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Mg_CN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Mg_SiN_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Mg",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Mg1 Si20 H12 N4 O1",
+      "bond_count": 111,
+      "avg_bond_len": 2.106,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Mg_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_SiN_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 N4 O1",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_La_SiN_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "La1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.201,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.901
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.901
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_La_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ce_SiN_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ce1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.192,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ce_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Nd_SiN_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Nd1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.18,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.857
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.857
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Nd_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Y_SiN_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Y1 Si20 H12 N4 O1",
+      "bond_count": 91,
+      "avg_bond_len": 2.162,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.776
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.776
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Y_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_SiP_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 P4 H12 O1",
+      "bond_count": 73,
+      "avg_bond_len": 2.181,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-O",
+          "length": 2.0
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_SiP_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_La_SiP_H_S": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "La1 Si20 P4 H12 S1",
+      "bond_count": 103,
+      "avg_bond_len": 2.224,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_La_SiP_H_S.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_SiAs_H_Se": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 As4 H12 Se1",
+      "bond_count": 73,
+      "avg_bond_len": 2.247,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "As-Si",
+          "length": 1.716
+        },
+        {
+          "atoms": "As-Si",
+          "length": 3.165
+        },
+        {
+          "atoms": "As-Si",
+          "length": 1.716
+        },
+        {
+          "atoms": "As-Si",
+          "length": 3.165
+        },
+        {
+          "atoms": "As-Se",
+          "length": 2.08
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_SiAs_H_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_SiN_F_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 N4 O1 F12",
+      "bond_count": 111,
+      "avg_bond_len": 2.258,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_SiN_F_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ce_SiN_F_S": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ce1 Si20 S1 N4 F12",
+      "bond_count": 89,
+      "avg_bond_len": 2.208,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ce_SiN_F_S.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_SiN_Cl_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "Cl",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 N4 Cl12 O1",
+      "bond_count": 99,
+      "avg_bond_len": 2.338,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_SiN_Cl_O.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_SiN_H_S": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 S1 N4",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_SiN_H_S.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_SiN_H_Se": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 Se1 N4",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_SiN_H_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_SiP_F_S": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 P4 S1 F12",
+      "bond_count": 73,
+      "avg_bond_len": 2.201,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-S",
+          "length": 2.0
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_SiP_F_S.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Nd_SiP_F_Se": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Nd1 Si20 P4 Se1 F12",
+      "bond_count": 103,
+      "avg_bond_len": 2.238,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Nd_SiP_F_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Y_SiAs_Cl_S": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "Cl",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Y1 Si20 As4 S1 Cl12",
+      "bond_count": 91,
+      "avg_bond_len": 2.374,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Y_SiAs_Cl_S.xyz",
+    "status": "OK"
+  },
+  "Chl_a_Ti_CN_H_O": {
+    "chlorophyll": "Chl_a",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 H12 C20 N4 O1",
+      "bond_count": 133,
+      "avg_bond_len": 1.955,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_a_Ti_CN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Mg_CN_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Mg",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Mg1 H12 C20 N4 O1",
+      "bond_count": 145,
+      "avg_bond_len": 1.924,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Mg_CN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Mg_SiN_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Mg",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Mg1 Si20 H12 N4 O1",
+      "bond_count": 111,
+      "avg_bond_len": 2.106,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Mg_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_SiN_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 N4 O1",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_La_SiN_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "La1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.201,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.901
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.901
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_La_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ce_SiN_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ce1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.192,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ce_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Nd_SiN_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Nd1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.18,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.857
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.857
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Nd_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Y_SiN_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Y1 Si20 H12 N4 O1",
+      "bond_count": 91,
+      "avg_bond_len": 2.162,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.776
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.776
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Y_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_SiP_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 P4 H12 O1",
+      "bond_count": 73,
+      "avg_bond_len": 2.181,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-O",
+          "length": 2.0
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_SiP_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_La_SiP_H_S": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "La1 Si20 P4 H12 S1",
+      "bond_count": 103,
+      "avg_bond_len": 2.224,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_La_SiP_H_S.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_SiAs_H_Se": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 As4 H12 Se1",
+      "bond_count": 73,
+      "avg_bond_len": 2.247,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "As-Si",
+          "length": 1.716
+        },
+        {
+          "atoms": "As-Si",
+          "length": 3.165
+        },
+        {
+          "atoms": "As-Si",
+          "length": 1.716
+        },
+        {
+          "atoms": "As-Si",
+          "length": 3.165
+        },
+        {
+          "atoms": "As-Se",
+          "length": 2.08
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_SiAs_H_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_SiN_F_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 N4 O1 F12",
+      "bond_count": 111,
+      "avg_bond_len": 2.258,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_SiN_F_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ce_SiN_F_S": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ce1 Si20 S1 N4 F12",
+      "bond_count": 89,
+      "avg_bond_len": 2.208,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ce_SiN_F_S.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_SiN_Cl_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "Cl",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 N4 Cl12 O1",
+      "bond_count": 99,
+      "avg_bond_len": 2.338,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_SiN_Cl_O.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_SiN_H_S": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 S1 N4",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_SiN_H_S.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_SiN_H_Se": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 Se1 N4",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_SiN_H_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_SiP_F_S": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 P4 S1 F12",
+      "bond_count": 73,
+      "avg_bond_len": 2.201,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-S",
+          "length": 2.0
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_SiP_F_S.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Nd_SiP_F_Se": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Nd1 Si20 P4 Se1 F12",
+      "bond_count": 103,
+      "avg_bond_len": 2.238,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Nd_SiP_F_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Y_SiAs_Cl_S": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "Cl",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Y1 Si20 As4 S1 Cl12",
+      "bond_count": 91,
+      "avg_bond_len": 2.374,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Y_SiAs_Cl_S.xyz",
+    "status": "OK"
+  },
+  "Chl_b_Ti_CN_H_O": {
+    "chlorophyll": "Chl_b",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 H12 C20 N4 O1",
+      "bond_count": 133,
+      "avg_bond_len": 1.955,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_b_Ti_CN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Mg_CN_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Mg",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Mg1 H12 C20 N4 O1",
+      "bond_count": 145,
+      "avg_bond_len": 1.924,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Mg_CN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Mg_SiN_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Mg",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Mg1 Si20 H12 N4 O1",
+      "bond_count": 111,
+      "avg_bond_len": 2.106,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Mg_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_SiN_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 N4 O1",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_La_SiN_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "La1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.201,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.901
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.901
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_La_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ce_SiN_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ce1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.192,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ce_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Nd_SiN_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Nd1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.18,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.857
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.857
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Nd_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Y_SiN_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Y1 Si20 H12 N4 O1",
+      "bond_count": 91,
+      "avg_bond_len": 2.162,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.776
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.776
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Y_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_SiP_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 P4 H12 O1",
+      "bond_count": 73,
+      "avg_bond_len": 2.181,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-O",
+          "length": 2.0
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_SiP_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_La_SiP_H_S": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "La1 Si20 P4 H12 S1",
+      "bond_count": 103,
+      "avg_bond_len": 2.224,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_La_SiP_H_S.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_SiAs_H_Se": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 As4 H12 Se1",
+      "bond_count": 73,
+      "avg_bond_len": 2.247,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "As-Si",
+          "length": 1.716
+        },
+        {
+          "atoms": "As-Si",
+          "length": 3.165
+        },
+        {
+          "atoms": "As-Si",
+          "length": 1.716
+        },
+        {
+          "atoms": "As-Si",
+          "length": 3.165
+        },
+        {
+          "atoms": "As-Se",
+          "length": 2.08
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_SiAs_H_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_SiN_F_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 N4 O1 F12",
+      "bond_count": 111,
+      "avg_bond_len": 2.258,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_SiN_F_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ce_SiN_F_S": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ce1 Si20 S1 N4 F12",
+      "bond_count": 89,
+      "avg_bond_len": 2.208,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ce_SiN_F_S.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_SiN_Cl_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "Cl",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 N4 Cl12 O1",
+      "bond_count": 99,
+      "avg_bond_len": 2.338,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_SiN_Cl_O.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_SiN_H_S": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 S1 N4",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_SiN_H_S.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_SiN_H_Se": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 Se1 N4",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_SiN_H_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_SiP_F_S": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 P4 S1 F12",
+      "bond_count": 73,
+      "avg_bond_len": 2.201,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-S",
+          "length": 2.0
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_SiP_F_S.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Nd_SiP_F_Se": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Nd1 Si20 P4 Se1 F12",
+      "bond_count": 103,
+      "avg_bond_len": 2.238,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Nd_SiP_F_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Y_SiAs_Cl_S": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "Cl",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Y1 Si20 As4 S1 Cl12",
+      "bond_count": 91,
+      "avg_bond_len": 2.374,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Y_SiAs_Cl_S.xyz",
+    "status": "OK"
+  },
+  "Chl_d_Ti_CN_H_O": {
+    "chlorophyll": "Chl_d",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 H12 C20 N4 O1",
+      "bond_count": 133,
+      "avg_bond_len": 1.955,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_d_Ti_CN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Mg_CN_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Mg",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Mg1 H12 C20 N4 O1",
+      "bond_count": 145,
+      "avg_bond_len": 1.924,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-C",
+          "length": 2.488
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Mg_CN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Mg_SiN_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Mg",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Mg1 Si20 H12 N4 O1",
+      "bond_count": 111,
+      "avg_bond_len": 2.106,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-Si",
+          "length": 2.706
+        },
+        {
+          "atoms": "Mg-N",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Mg_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_SiN_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 N4 O1",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_La_SiN_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "La1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.201,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "La-N",
+          "length": 2.55
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.901
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.901
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_La_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ce_SiN_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ce1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.192,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ce_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Nd_SiN_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Nd1 Si20 H12 N4 O1",
+      "bond_count": 89,
+      "avg_bond_len": 2.18,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "Nd-N",
+          "length": 2.48
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.857
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.857
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Nd_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Y_SiN_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Y1 Si20 H12 N4 O1",
+      "bond_count": 91,
+      "avg_bond_len": 2.162,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "Y-N",
+          "length": 2.35
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.776
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.776
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Y_SiN_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_SiP_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 P4 H12 O1",
+      "bond_count": 73,
+      "avg_bond_len": 2.181,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-O",
+          "length": 2.0
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_SiP_H_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_La_SiP_H_S": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "La",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "La1 Si20 P4 H12 S1",
+      "bond_count": 103,
+      "avg_bond_len": 2.224,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "La-P",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_La_SiP_H_S.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_SiAs_H_Se": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 As4 H12 Se1",
+      "bond_count": 73,
+      "avg_bond_len": 2.247,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "Ti-As",
+          "length": 2.6
+        },
+        {
+          "atoms": "As-Si",
+          "length": 1.716
+        },
+        {
+          "atoms": "As-Si",
+          "length": 3.165
+        },
+        {
+          "atoms": "As-Si",
+          "length": 1.716
+        },
+        {
+          "atoms": "As-Si",
+          "length": 3.165
+        },
+        {
+          "atoms": "As-Se",
+          "length": 2.08
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_SiAs_H_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_SiN_F_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 N4 O1 F12",
+      "bond_count": 111,
+      "avg_bond_len": 2.258,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_SiN_F_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ce_SiN_F_S": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ce",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ce1 Si20 S1 N4 F12",
+      "bond_count": 89,
+      "avg_bond_len": 2.208,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "Ce-N",
+          "length": 2.52
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 1.255
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.772
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        },
+        {
+          "atoms": "N-Si",
+          "length": 2.882
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ce_SiN_F_S.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_SiN_Cl_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "Cl",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 N4 Cl12 O1",
+      "bond_count": 99,
+      "avg_bond_len": 2.338,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_SiN_Cl_O.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_SiN_H_S": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 S1 N4",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_SiN_H_S.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_SiN_H_Se": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 H12 Se1 N4",
+      "bond_count": 111,
+      "avg_bond_len": 2.245,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-Si",
+          "length": 2.985
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_SiN_H_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_SiP_F_S": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 Si20 P4 S1 F12",
+      "bond_count": 73,
+      "avg_bond_len": 2.201,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "Ti-P",
+          "length": 2.5
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-Si",
+          "length": 1.622
+        },
+        {
+          "atoms": "P-Si",
+          "length": 3.083
+        },
+        {
+          "atoms": "P-S",
+          "length": 2.0
+        },
+        {
+          "atoms": "Si-Si",
+          "length": 1.872
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_SiP_F_S.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Nd_SiP_F_Se": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Nd",
+      "backbone": "Si",
+      "pyrrole_hetero": "P",
+      "periph_h": "F",
+      "keto_atom": "Se"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Nd1 Si20 P4 Se1 F12",
+      "bond_count": 103,
+      "avg_bond_len": 2.238,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-Si",
+          "length": 3.019
+        },
+        {
+          "atoms": "Nd-P",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Nd_SiP_F_Se.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Y_SiAs_Cl_S": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Y",
+      "backbone": "Si",
+      "pyrrole_hetero": "As",
+      "periph_h": "Cl",
+      "keto_atom": "S"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Y1 Si20 As4 S1 Cl12",
+      "bond_count": 91,
+      "avg_bond_len": 2.374,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-Si",
+          "length": 3.1
+        },
+        {
+          "atoms": "Y-As",
+          "length": 1.8
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Y_SiAs_Cl_S.xyz",
+    "status": "OK"
+  },
+  "Chl_f_Ti_CN_H_O": {
+    "chlorophyll": "Chl_f",
+    "substitution": {
+      "center": "Ti",
+      "backbone": "C",
+      "pyrrole_hetero": "N",
+      "periph_h": "H",
+      "keto_atom": "O"
+    },
+    "metrics": {
+      "n_atoms": 38,
+      "formula": "Ti1 H12 C20 N4 O1",
+      "bond_count": 133,
+      "avg_bond_len": 1.955,
+      "planarity_std": 0.0,
+      "bonds_sample": [
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-C",
+          "length": 2.773
+        },
+        {
+          "atoms": "Ti-N",
+          "length": 2.1
+        }
+      ]
+    },
+    "xyz_file": "structures/Chl_f_Ti_CN_H_O.xyz",
+    "status": "OK"
+  }
+}
